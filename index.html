@@ -1,0 +1,185 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>UZUMAKI | Homepage</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+    <link rel="stylesheet" href="./style.css?v=2">
+</head>
+
+<body>
+
+<!-- NAVIGATION -->
+<nav class="navbar navbar-expand-lg sticky-top site-nav">
+    <div class="container-fluid px-3 px-lg-4">
+
+        <a class="navbar-brand" href="index.html">UZUMAKI</a>
+
+        <button class="navbar-toggler" type="button"
+            data-bs-toggle="collapse"
+            data-bs-target="#mainNav">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse justify-content-end" id="mainNav">
+            <ul class="navbar-nav gap-lg-1">
+                <li class="nav-item"><a class="nav-link active" href="index.html">Homepage</a></li>
+                <li class="nav-item"><a class="nav-link" href="elementchecker.html">Element Checker</a></li>
+                <li class="nav-item"><a class="nav-link" href="clubmems.html">Club Members</a></li>
+                <li class="nav-item"><a class="nav-link" href="creator.html">Creator</a></li>
+            </ul>
+        </div>
+
+    </div>
+</nav>
+
+
+<!-- MAIN CONTENT -->
+<main class="page-wrap">
+
+    <section class="hero">
+        <p class="muted text-uppercase">Welcome to Kurouzu-cho</p>
+
+        <h1>THE SPIRAL BEGINS</h1>
+
+        <p class="lead muted mt-3">
+            A strange little archive of names, elements, and residents.
+            Made by cloclo.
+        </p>
+    </section>
+
+
+    <!-- NICKNAME ATLAS -->
+    <section class="panel p-4 p-md-5 mb-4">
+
+        <h2 class="panel-title h3">
+            <i class="bi bi-search"></i>
+            The Name Index
+        </h2>
+
+        <p class="muted">
+            Enter a name to discover its assigned nickname.
+        </p>
+
+        <form onsubmit="return false;">
+
+            <label class="form-label" for="atlas_name">
+                Enter a name
+            </label>
+
+            <div class="row g-3">
+
+                <div class="col-md-8">
+                    <input
+                        type="text"
+                        id="atlas_name"
+                        class="form-control form-control-lg"
+                        placeholder="e.g. Shuichi, Kirie, Claudia">
+                </div>
+
+                <div class="col-md-4 d-grid">
+                    <button
+                        type="button"
+                        id="nickname_button"
+                        class="btn btn-gold btn-lg">
+                        Find Nickname
+                    </button>
+                </div>
+
+            </div>
+
+        </form>
+
+        <div id="atlas_result" class="result">
+            Your assigned nickname will appear here.
+        </div>
+
+    </section>
+
+
+    <!-- WEBSITE LINKS -->
+    <h2 class="panel-title h4 mb-3">
+        Explore the Archives
+    </h2>
+
+    <div class="row g-3">
+
+        <div class="col-md-4">
+            <div class="panel feature-card">
+
+                <h3 class="h5 panel-title">
+                    <i class="bi bi-flask"></i>
+                    Element Archives
+                </h3>
+
+                <p class="muted">
+                    Identify chemical elements and discover their properties.
+                </p>
+
+                <a href="elementchecker.html">
+                    Open Element Checker →
+                </a>
+
+            </div>
+        </div>
+
+
+        <div class="col-md-4">
+            <div class="panel feature-card">
+
+                <h3 class="h5 panel-title">
+                    <i class="bi bi-people"></i>
+                    Residents' Registry
+                </h3>
+
+                <p class="muted">
+                    Explore the residents of Kurouzu-cho.
+                </p>
+
+                <a href="clubmems.html">
+                    Open Club Members →
+                </a>
+
+            </div>
+        </div>
+
+
+        <div class="col-md-4">
+            <div class="panel feature-card">
+
+                <h3 class="h5 panel-title">
+                    <i class="bi bi-person"></i>
+                    The Creator
+                </h3>
+
+                <p class="muted">
+                    Meet the person behind this website.
+                </p>
+
+                <a href="creator.html">
+                    Meet the Creator →
+                </a>
+
+            </div>
+        </div>
+
+    </div>
+
+</main>
+
+
+<!-- FOOTER -->
+<footer class="site-footer">
+    &copy; 2026 <span>UZUMAKI</span>. I love Shuichi Saito.
+</footer>
+
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js"></script>
+<script src="./script.js?v=2"></script>
+
+</body>
+</html>

@@ -1,0 +1,107 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>UZUMAKI | Element Archives</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<nav class="navbar navbar-expand-lg sticky-top site-nav">
+    <div class="container-fluid px-3 px-lg-4">
+        <a class="navbar-brand" href="index.html"><span class="mini-reactor"></span> UZUMAKI</a>
+
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse justify-content-end" id="mainNav">
+            <ul class="navbar-nav gap-lg-1">
+                <li class="nav-item"><a class="nav-link" href="index.html">Homepage</a></li>
+                <li class="nav-item"><a class="nav-link active" href="elementchecker.html">Element Checker</a></li>
+                <li class="nav-item"><a class="nav-link" href="clubmems.html">Club Members</a></li>
+                <li class="nav-item"><a class="nav-link" href="creator.html">Creator</a></li>
+            </ul>
+        </div>
+    </div>
+</nav>
+
+<main class="page-wrap">
+
+    <div class="row justify-content-center">
+        <div class="col-lg-8">
+
+            <section class="panel">
+
+                <div class="p-4 p-md-5 text-center border-bottom">
+                    <div class="mini-reactor mb-3" style="width:55px;height:55px;"></div>
+
+                    <h1 class="panel-title h3">
+                        <i class="bi bi-flask-fill"></i>
+                        Element Archives
+                    </h1>
+
+                    <p class="muted mb-0">Periodic Table Information Finder</p>
+                </div>
+
+                <div class="p-4 p-md-5">
+
+                    <div class="result mb-4">
+                        <strong>Instructions</strong>
+                        <p class="mb-0">
+                            Enter the symbol or full name of a non-metal element.
+                            Examples: H, O, C, Cl, Ne, Xe.
+                        </p>
+                    </div>
+
+                    <form onsubmit="return false;">
+                        <label class="form-label" for="element_name">
+                            <i class="bi bi-search"></i> Element Symbol or Name
+                        </label>
+
+                        <input
+                            type="text"
+                            id="element_name"
+                            class="form-control form-control-lg mb-3"
+                            placeholder="Enter H, Oxygen, Chlorine, etc.">
+
+                        <div class="d-grid">
+                            <button type="button" id="element_button" class="btn btn-gold btn-lg">
+                                Check Element
+                            </button>
+                        </div>
+                    </form>
+
+                    <hr class="my-4">
+
+                    <h2 class="panel-title h5">
+                        <i class="bi bi-card-list"></i> Element Information
+                    </h2>
+
+                    <div id="result" class="result">
+                        Your element information will appear here.
+                    </div>
+
+                </div>
+            </section>
+
+        </div>
+    </div>
+
+</main>
+
+<footer class="site-footer">
+    &copy; 2026 <span>UZUMAKI</span> &bull; Element Archives
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js"></script>
+<script src="script.js"></script>
+
+</body>
+</html>
